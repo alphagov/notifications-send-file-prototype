@@ -1,0 +1,547 @@
+{% extends "layouts/main.html" %}
+
+{% block content %}
+
+<div class="folder-heading-container">
+  
+    
+    <h1 class="govuk-heading-m folder-heading" id="page-header">
+      
+        
+          <span class="folder-heading-template">Templates</span>
+        
+      
+    </h1>
+  </div>
+
+    
+  
+    
+
+    
+
+    
+
+    
+
+
+    
+      
+  <form
+    method="post"
+    autocomplete="off"
+    class="sticky-scroll-area"
+    
+    data-notify-module="template-folder-form"
+    
+      
+    
+    novalidate
+  >
+    
+        
+
+
+
+
+  <div id="template-list" class="govuk-!-margin-top-1">
+    
+
+    
+      
+      
+
+      
+
+      
+
+      
+      
+
+      
+    
+
+    
+      
+
+
+
+
+
+
+
+
+<div class="govuk-form-group govuk-!-margin-bottom-0">
+
+  <fieldset class="govuk-fieldset"
+      
+          
+        
+      
+     id="templates_and_folders">
+    
+    <legend class="govuk-fieldset__legend govuk-visually-hidden">
+    
+      Choose templates or folders
+    
+    </legend>
+    
+
+    <div class="govuk-checkboxes" data-module="govuk-checkboxes">
+      
+      
+        
+    
+    
+      
+      
+      
+      
+      
+      
+      <div class="govuk-checkboxes__item template-list-item template-list-item-with-checkbox template-list-item-without-ancestors"><input class="govuk-checkboxes__input" id="templates-or-folder-2098f7ff-0834-4e30-b8da-eff1d066fff5" name="templates_and_folders" type="checkbox" value="2098f7ff-0834-4e30-b8da-eff1d066fff5">
+        <label class="govuk-label govuk-checkboxes__label template-list-item-label" for="templates-or-folder-2098f7ff-0834-4e30-b8da-eff1d066fff5">
+          <span class="govuk-visually-hidden">New bin orders</span>
+        </label>
+        
+        
+          
+          
+            <a href="/template" class="govuk-link govuk-link--no-visited-state template-list-template">
+              <span class="live-search-relevant">New bin orders</span>
+            </a>
+          
+        
+          <span id="2098f7ff-0834-4e30-b8da-eff1d066fff5-item-hint" class="govuk-hint govuk-checkboxes__hint template-list-item-hint">
+            Email template
+          </span>
+        </div>
+      
+    
+
+      
+      
+    </div>
+
+  </fieldset>
+
+</div>
+
+    
+    
+  </div>
+
+        
+
+<div id="sticky_template_forms template-forms">
+  <h2 class="govuk-heading-m js-hidden">Template and folder actions</h2>
+  <button name="operation" value="unknown" hidden></button>
+  <input type="hidden" name="csrf_token" value="IjMwZjgxZDY5YmNlYzU2Yjg0MTFhMGJkZDMwNjFhMTIxZWE0Njc3OGYi.axK4tg.vyTV4djgBCoh1DgQB5IV1PdQ748" />
+  
+    
+    
+    <div id="move_to_folder_radios" class="sticky-template-form" role="region" aria-label="Move selected items to a folder">
+      <h3 class="govuk-heading-s js-hidden">Move selected items to a folder</h3>
+      <div class="js-will-stick-at-bottom-when-scrolling">
+      
+
+
+
+
+
+
+<div class="govuk-form-group govuk-form-group--nested-radio">
+
+  <fieldset class="govuk-fieldset"
+      
+          
+        
+      
+     id="move_to">
+    
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--s, govuk-!-font-weight-regular">
+    
+      Choose a folder
+    
+    </legend>
+    
+
+    <ul class="govuk-radios" data-module="govuk-radios">
+      
+      
+        
+    
+      
+      
+      
+      <li class="govuk-radios__item">
+        <input class="govuk-radios__input" id="move_to-0" name="move_to" type="radio" value="__NONE__">
+        <label class="govuk-label govuk-radios__label" for="move_to-0">
+          Templates
+        </label>
+        
+          
+
+
+
+
+
+
+  <div class="govuk-form-group">
+
+    <fieldset class="govuk-fieldset">
+      
+      <legend class="govuk-fieldset__legend govuk-visually-hidden ">
+      
+        Templates
+      
+      </legend>
+      
+
+      <ul class="govuk-radios" data-module="govuk-radios">
+        
+        
+        
+    </ul>
+
+    </fieldset>
+
+  </div>
+
+      
+      </li>
+      
+    
+      
+      
+  </ul>
+
+  </fieldset>
+
+</div>
+
+    
+    </div>
+      <div class="js-will-stick-at-bottom-when-scrolling">
+      
+  <div class="page-footer">
+    
+      <input type="hidden" name="csrf_token" value="IjMwZjgxZDY5YmNlYzU2Yjg0MTFhMGJkZDMwNjFhMTIxZWE0Njc3OGYi.axK4tg.vyTV4djgBCoh1DgQB5IV1PdQ748" />
+
+      
+      
+      
+      
+      
+      
+      
+      
+        
+        
+      
+
+      
+
+  
+
+<button type="submit" value="move-to-existing-folder" name="operation" class="govuk-button page-footer__button" data-module="govuk-button">
+  Move<span class="govuk-visually-hidden">  selection to folder</span>
+</button>
+
+
+    
+    
+    
+
+  </div>
+
+      </div>
+    </div>
+    <div id="move_to_new_folder_form" class="sticky-template-form" role="region" aria-label="Add and name a new folder to move selected items to">
+      <h3 class="govuk-heading-s js-hidden">Add and name a new folder to move selected items to</h3>
+      <div class="js-will-stick-at-bottom-when-scrolling">
+        
+
+
+
+
+  
+<div class="govuk-form-group">
+  <label class="govuk-label" for="move_to_new_folder_name">
+    Folder name
+  </label>
+
+
+  <input
+    
+        
+      
+    
+        
+      
+    
+        
+      
+    
+        
+      
+    
+    
+    
+    
+    
+    
+    
+    
+    
+   class="govuk-input govuk-!-width-full" id="move_to_new_folder_name" name="move_to_new_folder_name" type="text">
+
+</div>
+
+    
+        
+  <div class="page-footer">
+    
+      <input type="hidden" name="csrf_token" value="IjMwZjgxZDY5YmNlYzU2Yjg0MTFhMGJkZDMwNjFhMTIxZWE0Njc3OGYi.axK4tg.vyTV4djgBCoh1DgQB5IV1PdQ748" />
+
+      
+      
+      
+      
+      
+      
+      
+      
+
+      
+
+  
+
+<button type="submit" value="move-to-new-folder" name="operation" class="govuk-button page-footer__button" data-module="govuk-button">
+  Add to new folder
+</button>
+
+
+    
+    
+    
+
+  </div>
+
+      </div>
+    </div>
+  
+  
+  
+  <div id="add_new_folder_form" class="sticky-template-form" role="region" aria-label="Add a new folder">
+    <h3 class="govuk-heading-s js-hidden">Add a new folder</h3>
+    <div class="js-will-stick-at-bottom-when-scrolling">
+      
+
+
+
+
+  
+<div class="govuk-form-group">
+  <label class="govuk-label" for="add_new_folder_name">
+    Folder name
+  </label>
+
+
+  <input
+    
+        
+      
+    
+        
+      
+    
+        
+      
+    
+        
+      
+    
+    
+    
+    
+    
+    
+    
+    
+    
+   class="govuk-input govuk-!-width-full" id="add_new_folder_name" name="add_new_folder_name" type="text">
+
+</div>
+
+    
+      
+  <div class="page-footer">
+    
+      <input type="hidden" name="csrf_token" value="IjMwZjgxZDY5YmNlYzU2Yjg0MTFhMGJkZDMwNjFhMTIxZWE0Njc3OGYi.axK4tg.vyTV4djgBCoh1DgQB5IV1PdQ748" />
+
+      
+      
+      
+      
+      
+      
+      
+      
+
+      
+
+  
+
+<button type="submit" value="add-new-folder" name="operation" class="govuk-button page-footer__button" data-module="govuk-button">
+  Add new folder
+</button>
+
+
+    
+    
+    
+
+  </div>
+
+    </div>
+  </div>
+  <div id="add_new_template_form" class="sticky-template-form" role="region" aria-label="Add a new template">
+    <h3 class="govuk-heading-s js-hidden">Add a new template</h3>
+    <div class="js-will-stick-at-bottom-when-scrolling">
+     
+
+
+
+
+
+
+<div class="govuk-form-group">
+
+  <fieldset class="govuk-fieldset"
+      
+          
+        
+      
+     id="add_template_by_template_type">
+    
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--s, govuk-!-font-weight-regular">
+    
+      New template
+    
+    </legend>
+    
+
+    <div class="govuk-radios" data-module="govuk-radios">
+      
+      
+        
+    
+      
+      
+      
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="add_template_by_template_type-0" name="add_template_by_template_type" type="radio" value="email">
+        <label class="govuk-label govuk-radios__label" for="add_template_by_template_type-0">
+          Email
+        </label>
+        
+      </div>
+      
+    
+      
+        
+    
+      
+      
+      
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="add_template_by_template_type-1" name="add_template_by_template_type" type="radio" value="sms">
+        <label class="govuk-label govuk-radios__label" for="add_template_by_template_type-1">
+          Text message
+        </label>
+        
+      </div>
+      
+    
+      
+        
+    
+      
+      
+      
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="add_template_by_template_type-2" name="add_template_by_template_type" type="radio" value="letter">
+        <label class="govuk-label govuk-radios__label" for="add_template_by_template_type-2">
+          Letter
+        </label>
+        
+      </div>
+      
+    
+      
+        
+    
+      
+      
+      
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="add_template_by_template_type-3" name="add_template_by_template_type" type="radio" value="copy-existing">
+        <label class="govuk-label govuk-radios__label" for="add_template_by_template_type-3">
+          Copy an existing template
+        </label>
+        
+      </div>
+      
+    
+      
+      
+    </div>
+
+  </fieldset>
+
+</div>
+
+    
+    </div>
+    <div class="js-will-stick-at-bottom-when-scrolling">
+    
+  <div class="page-footer">
+    
+      <input type="hidden" name="csrf_token" value="IjMwZjgxZDY5YmNlYzU2Yjg0MTFhMGJkZDMwNjFhMTIxZWE0Njc3OGYi.axK4tg.vyTV4djgBCoh1DgQB5IV1PdQ748" />
+
+      
+      
+      
+      
+      
+      
+      
+      
+
+      
+
+  
+
+<button type="submit" value="add-new-template" name="operation" class="govuk-button page-footer__button" data-module="govuk-button">
+  Continue
+</button>
+
+
+    
+    
+    
+
+  </div>
+
+    </div>
+  </div>
+  <div class="selection-counter govuk-visually-hidden" role="status" aria-live="polite">
+    Nothing selected
+  </div>
+</div>
+      
+  </form>
+
+
+{% endblock %}
