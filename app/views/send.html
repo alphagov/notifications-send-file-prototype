@@ -11,7 +11,7 @@
   
   <form
     method="post"
-    action="/services/4a8086c2-49f3-40e5-adc6-87ba3d856a4d/send/2098f7ff-0834-4e30-b8da-eff1d066fff5/one-off/step-0"
+    action="/check"
     autocomplete="off"
     class="js-stick-at-top-when-scrolling send-one-off-form"
     
@@ -32,36 +32,13 @@
 
 
   
-<div class="govuk-form-group">
+<div class="govuk-form-group govuk-!-margin-bottom-2">
   <label class="govuk-label" for="placeholder_value">
     email address
   </label>
 
 
   <input
-    
-        
-      
-    
-        
-      
-    
-        
-      
-    
-        
-      
-    
-        
-      
-    
-    
-    
-    
-    
-    
-    
-    
    class="govuk-input govuk-!-width-full" id="placeholder_value" name="placeholder_value" type="email" spellcheck="false">
 
 </div>
@@ -69,13 +46,9 @@
     
       </div>
       
-        <div class="govuk-grid-column-full">
+        <div class="govuk-grid-column-full">         
           
-            <a class="govuk-link govuk-link--no-visited-state govuk-!-margin-right-3" href="/services/4a8086c2-49f3-40e5-adc6-87ba3d856a4d/send/2098f7ff-0834-4e30-b8da-eff1d066fff5/csv">Upload a list of email addresses</a>
-            
-          
-          
-            <a href="/services/4a8086c2-49f3-40e5-adc6-87ba3d856a4d/template/2098f7ff-0834-4e30-b8da-eff1d066fff5/one-off/send-to-myself" class="govuk-link govuk-link--no-visited-state govuk-!-margin-right-3">Use my email address</a>
+            <a href="/send-to-myself" class="govuk-link govuk-link--no-visited-state govuk-!-margin-right-3">Use test@example.com</a>
           
         </div>
       
@@ -88,7 +61,6 @@
     
   <div class="page-footer">
     
-      <input type="hidden" name="csrf_token" value="IjMwZjgxZDY5YmNlYzU2Yjg0MTFhMGJkZDMwNjFhMTIxZWE0Njc3OGYi.axK-6g.akaXp25X32skYvK8Li80qBJpHdU" />
 
       
       
@@ -105,7 +77,8 @@
 
 <button type="submit" class="govuk-button page-footer__button" data-module="govuk-button">
   Continue
-</button>
+</button> 
+            <a class="govuk-button govuk-button--secondary" href="/upload">Upload a list of email addresses</a>
 
 
     
