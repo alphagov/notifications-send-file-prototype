@@ -1,0 +1,15 @@
+{% macro templateContent(sessionData) %}
+    {% if sessionData['template_content'] %}
+      {% set contentToRender = sessionData['template_content'] %}
+    {% else %}
+      {% set contentToRender %}
+Confirmation of your new bin order
+
+((receipt.pdf))
+      {% endset %}
+    {% endif %}
+
+    {{ contentToRender|nl2br|replace('((receipt.pdf))', '<a href="/preview" class="govuk-link govuk-link--no-visited-state">receipt</a>')|safe }}
+    <br/><br/>
+
+{% endmacro %}

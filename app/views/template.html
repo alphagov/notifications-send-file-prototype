@@ -1,5 +1,7 @@
 {% extends "layouts/main.html" %}
 
+{% from "_template_content.html" import templateContent %}
+
 {% block content %}
 
 
@@ -137,12 +139,7 @@
 </dl>
 
   <div class="email-message-body">
-    {% if data['template_content'] %}
-      {{ data['template_content']|nl2br|safe }}<br/><br/>
-    {% else %}
-      <p>Confirmation of your new bin order</p>
-      <p><span class="placeholder">((receipt.pdf))</span></p>
-    {% endif %}
+    {{ templateContent(data) }}
   </div>
 </div>
 

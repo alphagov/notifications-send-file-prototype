@@ -1,5 +1,7 @@
 {% extends "layouts/main.html" %}
 
+{% from "_template_content.html" import templateContent %}
+
 {% block content %}
 
 <a href="/send" class="govuk-back-link">Back</a>
@@ -75,7 +77,7 @@
 </dl>
 
   <div class="email-message-body">
-    <p style="Margin: 0 0 20px 0; font-size: 19px; line-height: 25px; color: #0B0C0C;">Confirmation of your new bin order</p><p style="Margin: 0 0 20px 0; font-size: 19px; line-height: 25px; color: #0B0C0C;">foo</p>
+    {{ templateContent(data) }}
   </div>
 </div>
 

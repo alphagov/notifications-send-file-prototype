@@ -16,3 +16,8 @@ router.get('/send-to-myself', (request, response) => {
     response.redirect('/check');
 });
 
+router.post('/remove-file', (request, response) => {
+    request.session.data['recipient'] = 'foo@bar.com'
+    response.redirect('/template')
+});
+
