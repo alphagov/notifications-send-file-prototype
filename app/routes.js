@@ -17,7 +17,7 @@ router.get('/send-to-myself', (request, response) => {
 });
 
 router.post('/remove-file', (request, response) => {
-    request.session.data['recipient'] = 'foo@bar.com'
+    request.session.data['template_content'] = request.session.data['template_content'].replace("((receipt.pdf))", "");
     response.redirect('/template')
 });
 
