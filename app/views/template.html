@@ -57,14 +57,14 @@
     <div class="govuk-grid-row govuk-!-margin-bottom-1">
   
     <div class="govuk-grid-column-one-half govuk-!-margin-bottom-3">
-      <a href="https://www.notifications.service.gov.uk/services/4a8086c2-49f3-40e5-adc6-87ba3d856a4d/send/2098f7ff-0834-4e30-b8da-eff1d066fff5/set-sender" class="govuk-link govuk-link--inverse pill-separate-item">
+      <a href="/send" class="govuk-link govuk-link--inverse pill-separate-item">
         Get ready to send<span class="govuk-visually-hidden"> a message using this template</span>
       </a>
     </div>
   
   
     <div class="govuk-grid-column-one-half govuk-!-margin-bottom-3">
-      <a href="https://www.notifications.service.gov.uk/services/4a8086c2-49f3-40e5-adc6-87ba3d856a4d/templates/2098f7ff-0834-4e30-b8da-eff1d066fff5/edit" class="govuk-link govuk-link--inverse pill-separate-item">
+      <a href="/edit" class="govuk-link govuk-link--inverse pill-separate-item">
         Edit<span class="govuk-visually-hidden"> this template</span>
       </a>
     </div>
@@ -137,7 +137,12 @@
 </dl>
 
   <div class="email-message-body">
-    <p style="Margin: 0 0 20px 0; font-size: 19px; line-height: 25px; color: #0B0C0C;">Confirmation of your new bin order</p><p style="Margin: 0 0 20px 0; font-size: 19px; line-height: 25px; color: #0B0C0C;"><span class="placeholder">((receipt.pdf))</span></p>
+    {% if data['template_content'] %}
+      {{ data['template_content'] }}
+    {% else %}
+      <p>Confirmation of your new bin order</p>
+      <p><span class="placeholder">((receipt.pdf))</span></p>
+    {% endif %}
   </div>
 </div>
 
