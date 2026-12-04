@@ -10,3 +10,9 @@ const router = govukPrototypeKit.requests.setupRouter()
 router.get('/', (request, response) => {
     response.redirect('/templates');
 });
+
+router.get('/send-to-myself', (request, response) => {
+    request.session.data['recipient'] = 'foo@bar.com'
+    response.redirect('/check');
+});
+

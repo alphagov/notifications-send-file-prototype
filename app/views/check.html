@@ -1,0 +1,99 @@
+{% extends "layouts/main.html" %}
+
+{% block content %}
+
+<a href="/send" class="govuk-back-link">Back</a>
+
+<h1 class="heading-large " id="page-header">Preview of ‘New bin orders’</h1>
+
+
+  
+
+  
+
+
+
+
+  
+    
+  
+
+  
+
+
+
+
+
+
+<div class="email-message">
+  
+
+
+  
+
+  
+
+  
+<dl class="govuk-summary-list email-message-meta">
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      From
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Empty service
+    </dd>
+    
+  </div>
+  
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      To
+    </dt>
+    <dd class="govuk-summary-list__value email-message-meta__send-to">
+      {{ data['recipient'] }}
+    </dd>
+    
+  </div>
+  
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Subject
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Confirmation of your new bin order
+    </dd>
+    
+  </div>
+  
+
+</dl>
+
+  <div class="email-message-body">
+    <p style="Margin: 0 0 20px 0; font-size: 19px; line-height: 25px; color: #0B0C0C;">Confirmation of your new bin order</p><p style="Margin: 0 0 20px 0; font-size: 19px; line-height: 25px; color: #0B0C0C;">foo</p>
+  </div>
+</div>
+
+  <div class="js-stick-at-bottom-when-scrolling">
+    
+    <form method="post" action="task-complete" enctype="multipart/form-data" class='page-footer'>
+      
+        
+        
+
+<button type="submit" class="govuk-button" data-module="govuk-button">
+  Send 1 email
+</button>
+
+      
+      
+    </form>
+  </div>
+
+
+{% endblock %}
