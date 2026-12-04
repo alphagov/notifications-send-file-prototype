@@ -128,7 +128,7 @@
       Subject
     </dt>
     <dd class="govuk-summary-list__value">
-      Confirmation of your new bin order
+      {{ data['subject'] or 'Confirmation of your new bin order' }}
     </dd>
     
   </div>
@@ -152,7 +152,7 @@
     <div class="js-stick-at-bottom-when-scrolling">
       <span class="email-files-selected-counter">
       
-        No files
+        1 file
       
       attached
       </span>
@@ -161,8 +161,8 @@
 
   
 
-<a href="https://www.notifications.service.gov.uk/services/4a8086c2-49f3-40e5-adc6-87ba3d856a4d/templates/2098f7ff-0834-4e30-b8da-eff1d066fff5/files" role="button" draggable="false" class="govuk-button govuk-button--secondary attach-files__button" data-module="govuk-button" data-govuk-button-init="">
-  Attach files
+<a href="/manage-files" role="button" draggable="false" class="govuk-button govuk-button--secondary attach-files__button" data-module="govuk-button" data-govuk-button-init="">
+  Manage files
 </a>
 
       </div>

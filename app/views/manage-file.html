@@ -1,0 +1,80 @@
+{% extends "layouts/main.html" %}
+
+{% block content %}
+
+<a href="/manage-files" class="govuk-back-link">Back</a>
+
+<h1 class="govuk-heading-l" id="govuk-page-header">file.jpeg</h1>
+  
+<dl class="govuk-summary-list notify-summary-list">
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key notify-summary-list__key notify-summary-list__key--35-100">
+      Link text
+    </dt>
+    <dd class="govuk-summary-list__value govuk-summary-list__value--truncate">
+      file
+    </dd>
+    
+    <dd class="govuk-summary-list__actions">
+            <a class="govuk-link govuk-link--no-visited-state" href="javascript:void(0);">Change<span class="govuk-visually-hidden"> link text for the file</span></a>
+      
+    </dd>
+    
+  </div>
+  
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key notify-summary-list__key notify-summary-list__key--35-100">
+      Available for
+    </dt>
+    <dd class="govuk-summary-list__value">
+      
+        26 weeks after sending<br>
+        <span class='govuk-hint'>(about 6 months)</span>
+    
+    </dd>
+    
+    <dd class="govuk-summary-list__actions">
+            <a class="govuk-link govuk-link--no-visited-state" href="javascript:void(0);">Change<span class="govuk-visually-hidden"> how long the file should be available once it&#39;s sent</span></a>
+      
+    </dd>
+    
+  </div>
+  
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key notify-summary-list__key notify-summary-list__key--35-100">
+      Ask recipient for email address
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Yes
+    </dd>
+    
+    <dd class="govuk-summary-list__actions">
+            <a class="govuk-link govuk-link--no-visited-state" href="javascript:void(0);">Change<span class="govuk-visually-hidden"> if recipient should be asked for email address</span></a>
+      
+    </dd>
+    
+  </div>
+  
+
+</dl>
+
+
+  
+  <div class="page-footer">
+    
+    
+      <span class="page-footer-link page-footer-delete-link-without-button">
+        <a class="govuk-link govuk-link--destructive" href="/remove-file">Remove this file</a>
+      </span>
+    
+    
+
+  </div>
+
+{% endblock %}
