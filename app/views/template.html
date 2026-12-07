@@ -148,8 +148,11 @@
   <div class="govuk-!-margin-bottom-2 sticky-scroll-area">
     <div class="js-stick-at-bottom-when-scrolling">
       <span class="email-files-selected-counter">
-      
+      {% if not data['template_content'] or ('((receipt.pdf))' in data['template_content']) %}
         1 file
+      {% else %}
+        No files
+      {% endif %}
       
       attached
       </span>
@@ -159,7 +162,11 @@
   
 
 <a href="/manage-files" role="button" draggable="false" class="govuk-button govuk-button--secondary attach-files__button" data-module="govuk-button" data-govuk-button-init="">
-  Manage files
+  {% if not data['template_content'] or ('((receipt.pdf))' in data['template_content']) %}
+    Manage files
+  {% else %}
+    Attach files
+  {% endif %}
 </a>
 
       </div>
