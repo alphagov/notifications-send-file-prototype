@@ -144,22 +144,15 @@
 
 
 <div class="govuk-form-group govuk-textarea-highlight">
+
+
   <label class="govuk-label" for="template_content">
     Message
   </label>
 
-
-
   <textarea class="govuk-textarea govuk-!-width-full govuk-textarea-highlight__textbox" id="template_content" name="template_content" rows="8"
-    
-        
-      
-    
-        
-      
-    
    data-notify-module="enhanced-textbox" data-highlight-placeholders="true">
-    {{- templateContent(html=false) -}}
+    {{- templateContent(data, html=false) -}}
   </textarea>
 
 </div>

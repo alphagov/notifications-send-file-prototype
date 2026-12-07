@@ -17,6 +17,9 @@ router.get('/send-to-myself', (request, response) => {
 });
 
 router.post('/remove-file', (request, response) => {
+    if (!request.session.data['template_content']) {
+        request.session.data['template_content'] = "Confirmation of your new bin order\n\n((receipt.pdf))"
+    }
     request.session.data['template_content'] = request.session.data['template_content'].replace("((receipt.pdf))", "");
     response.redirect('/template')
 });

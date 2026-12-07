@@ -7,13 +7,13 @@ Confirmation of your new bin order
 
 ((receipt.pdf))
       {%- endset -%}
-    {% endif -%}
+    {%- endif -%}
 
     {%- if html -%}
       {{- contentToRender|nl2br|replace('((receipt.pdf))', '<a href="/preview" class="govuk-link govuk-link--no-visited-state">receipt</a>')|safe -}}
       <br/><br/>
     {%- else -%}
       {{- contentToRender -}}
-    {% endif -%}
+    {%- endif -%}
 
 {%- endmacro %}
