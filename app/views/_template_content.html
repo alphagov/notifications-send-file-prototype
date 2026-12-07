@@ -1,15 +1,19 @@
-{% macro templateContent(sessionData) %}
-    {% if sessionData['template_content'] %}
+{% macro templateContent(sessionData, html=true) -%}
+    {%- if sessionData['template_content'] %}
       {% set contentToRender = sessionData['template_content'] %}
-    {% else %}
-      {% set contentToRender %}
+    {%- else -%}
+      {%- set contentToRender -%}
 Confirmation of your new bin order
 
 ((receipt.pdf))
-      {% endset %}
-    {% endif %}
+      {%- endset -%}
+    {% endif -%}
 
-    {{ contentToRender|nl2br|replace('((receipt.pdf))', '<a href="/preview" class="govuk-link govuk-link--no-visited-state">receipt</a>')|safe }}
-    <br/><br/>
+    {%- if html -%}
+      {{- contentToRender|nl2br|replace('((receipt.pdf))', '<a href="/preview" class="govuk-link govuk-link--no-visited-state">receipt</a>')|safe -}}
+      <br/><br/>
+    {%- else -%}
+      {{- contentToRender -}}
+    {% endif -%}
 
-{% endmacro %}
+{%- endmacro %}
