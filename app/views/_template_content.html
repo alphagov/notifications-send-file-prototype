@@ -10,7 +10,7 @@ Confirmation of your new bin order
     {%- endif -%}
 
     {%- if html -%}
-      {{- contentToRender|nl2br|replace('((receipt.pdf))', '<a href="/preview" class="govuk-link govuk-link--no-visited-state">receipt</a>')|safe -}}
+      {{- contentToRender|nl2br|replace('((receipt.pdf))', '<a href="/preview-landing" class="govuk-link govuk-link--no-visited-state">receipt</a>')|safe -}}
       <br/><br/>
     {%- else -%}
       {{- contentToRender -}}
