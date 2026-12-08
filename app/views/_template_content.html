@@ -1,4 +1,4 @@
-{% macro templateContent(sessionData, html=true) -%}
+{%- macro templateContent(sessionData, html=true) -%}
     {%- if sessionData['template_content'] %}
       {% set contentToRender = sessionData['template_content'] %}
     {%- else -%}
@@ -16,4 +16,4 @@ Confirmation of your new bin order
       {{- contentToRender -}}
     {%- endif -%}
 
-{%- endmacro %}
+{%- endmacro -%}
