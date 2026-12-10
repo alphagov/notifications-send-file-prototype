@@ -1,0 +1,43 @@
+{% extends "govuk-prototype-kit/layouts/unbranded.html" %}
+
+
+
+{% block content %}
+
+
+<form method="post" action="/templates">
+  
+
+      
+
+      <h1 class="govuk-heading-xl">
+        Confirm your email address
+      </h1>
+
+      
+
+      
+
+
+
+  
+<div class="govuk-form-group">
+  <label class="govuk-label" for="password">
+    Email address
+  </label>
+
+
+  <input class="govuk-input govuk-input--width-30" id="participantEmail" name="participantEmail" type="text">
+
+</div>
+
+
+      
+<button type="submit" class="govuk-button" data-module="govuk-button" data-govuk-button-init="">
+  Continue
+</button>
+
+    
+</form>
+
+{% endblock %}
