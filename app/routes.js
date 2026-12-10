@@ -7,7 +7,7 @@ const govukPrototypeKit = require('govuk-prototype-kit')
 const router = govukPrototypeKit.requests.setupRouter()
 
 router.get('/send-to-myself', (request, response) => {
-    request.session.data['recipient'] = 'foo@bar.com'
+    request.session.data['recipient'] = request.session.data['participantEmail']
     response.redirect('/check');
 });
 
