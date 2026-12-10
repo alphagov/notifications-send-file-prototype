@@ -6,12 +6,6 @@
 const govukPrototypeKit = require('govuk-prototype-kit')
 const router = govukPrototypeKit.requests.setupRouter()
 
-// Add your routes here
-router.get('/', (request, response) => {
-    request.session.data['participantEmail'] = request.query['email']
-    response.redirect('/templates');
-});
-
 router.get('/send-to-myself', (request, response) => {
     request.session.data['recipient'] = 'foo@bar.com'
     response.redirect('/check');
