@@ -1,4 +1,5 @@
 {
   "serviceName": "Garden Waste Collections – Westermere Town Council ",
-  "useServiceNavigation": true
+  "useServiceNavigation": true,
+  "defaultTemplateContent": "foo"
 }
