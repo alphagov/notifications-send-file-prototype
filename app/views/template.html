@@ -157,20 +157,18 @@
       attached
       </span>
 
-        
+      {% if not data['template_content'] or ('((receipt.pdf))' in data['template_content']) %}
+        <a href="/manage-files" role="button" draggable="false" class="govuk-button govuk-button--secondary attach-files__button" data-module="govuk-button" data-govuk-button-init="">
+          Manage files
+        </a>
+      {% else %}
+        <a href="/task-complete" role="button" draggable="false" class="govuk-button govuk-button--secondary attach-files__button" data-module="govuk-button" data-govuk-button-init="">
+          Attach files
+        </a>
+      {% endif %}
 
-  
-
-<a href="/manage-files" role="button" draggable="false" class="govuk-button govuk-button--secondary attach-files__button" data-module="govuk-button" data-govuk-button-init="">
-  {% if not data['template_content'] or ('((receipt.pdf))' in data['template_content']) %}
-    Manage files
-  {% else %}
-    Attach files
-  {% endif %}
-</a>
-
-      </div>
     </div>
+  </div>
 
   
   
