@@ -1,7 +1,7 @@
 {%- macro templateContent(sessionData, default, html=true) -%}
 
     {%- if html -%}
-      {{- sessionData['template_content']|nl2br|replace('((Garden_waste_invoice_18927283.pdf))', '<a href="/preview-landing" class="govuk-link govuk-link--no-visited-state">Garden_waste_invoice_18927283</a>')|safe -}}
+      {{- sessionData['template_content']|nl2br|replace('((' + sessionData['filename'] + '))', '<a href="/preview-landing" class="govuk-link govuk-link--no-visited-state">' + sessionData['filename'] + '</a>')|safe -}}
       <br/><br/>
     {%- else -%}
       {{- sessionData['template_content'] -}}

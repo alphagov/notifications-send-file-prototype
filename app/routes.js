@@ -6,7 +6,7 @@
 const govukPrototypeKit = require('govuk-prototype-kit')
 const router = govukPrototypeKit.requests.setupRouter()
 
-const filename = 'Garden_waste_invoice_18927283.pdf'
+const filename = 'Invoice_David_Chan_2026_00418.pdf'
 const defaultTemplateContent = `Dear Mr Chan, 
 
 We have received your order for you new Garden Waste bin. 
@@ -66,7 +66,7 @@ router.get('/send-to-myself', (request, response) => {
 });
 
 router.post('/remove-file', (request, response) => {
-    request.session.data['template_content'] = request.session.data['template_content'].replace("((receipt.pdf))", "");
+    request.session.data['template_content'] = request.session.data['template_content'].replace('((' + filename + '))', '');
     response.redirect('/template')
 });
 
