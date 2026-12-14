@@ -143,12 +143,13 @@
   </div>
 </div>
 
+{% set hasFiles = (data['filename'] in data['template_content']) %}
 
   <h2 class="govuk-visually-hidden">Added Files</h2>
   <div class="govuk-!-margin-bottom-2 sticky-scroll-area">
     <div class="js-stick-at-bottom-when-scrolling">
       <span class="email-files-selected-counter">
-      {% if not data['template_content'] or ('((receipt.pdf))' in data['template_content']) %}
+      {% if hasFiles %}
         1 file
       {% else %}
         No files
@@ -157,7 +158,7 @@
       attached
       </span>
 
-      {% if not data['template_content'] or ('((receipt.pdf))' in data['template_content']) %}
+      {% if hasFiles %}
         <a href="/manage-files" role="button" draggable="false" class="govuk-button govuk-button--secondary attach-files__button" data-module="govuk-button" data-govuk-button-init="">
           Manage files
         </a>

@@ -6,7 +6,7 @@
 const govukPrototypeKit = require('govuk-prototype-kit')
 const router = govukPrototypeKit.requests.setupRouter()
 
-
+const filename = 'Garden_waste_invoice_18927283.pdf'
 const defaultTemplateContent = `Dear Mr Chan, 
 
 We have received your order for you new Garden Waste bin. 
@@ -49,13 +49,14 @@ Privacy notice:
 
 www.westermere.gov.uk/privacy 
 
-((Garden_waste_invoice_18927283.pdf))  
+((${filename}))  
 `
 
 router.use((request, result, next) => {
     if (!request.session.data['template_content']) {
         request.session.data['template_content'] = defaultTemplateContent;
     }
+    request.session.data['filename'] = filename
     next();
 })
 
